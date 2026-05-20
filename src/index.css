@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+@layer base {
+  @font-face {
+    font-family: 'Segoe UI Custom';
+    src: local('Segoe UI'), local('SegoeUI');
+    font-weight: 400;
+  }
+
+  @font-face {
+    font-family: 'Segoe UI Custom';
+    src: local('Segoe UI Bold'), local('SegoeUI-Bold');
+    font-weight: 700;
+  }
+  
+ 
+
+  body {
+    font-family: 'Segoe UI Custom', system-ui, -apple-system, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
